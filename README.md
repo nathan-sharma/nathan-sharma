@@ -1,4 +1,4 @@
 ## Hey, I'm Nathan! 
-I'm a junior at Cinco Ranch High School, and I love math, science, and music. 
+I'm a junior at Cinco Ranch High School.
 
 Founder & lead of Project [AgraBhi](https://agrabhi.com) 🌱⚙️
